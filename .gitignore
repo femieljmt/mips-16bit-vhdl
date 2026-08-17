@@ -1,0 +1,46 @@
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+c5_pin_model_dump/
+*.rpt
+*.summary
+*.smsg
+*.jdi
+*.sof
+*.pof
+*.rbf
+*.qws
+*.qdf
+*.qarlog
+*.qmsg
+*.done
+*.pin
+*.fit
+*.map
+*.sta
+*.asm
+*.eda
+*.flow
+*.sld
+*.cdf
+*.cr.mti
+
+# ModelSim generated files
+work/
+transcript
+vsim.wlf
+modelsim.ini
+*.mpf
+*.mti
+*.bak
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
